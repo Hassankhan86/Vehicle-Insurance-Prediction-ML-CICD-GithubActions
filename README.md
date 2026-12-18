@@ -150,8 +150,8 @@ Welcome to this MLOps project, designed to demonstrate a robust pipeline for man
 ---
 
 ## Web App Screenshot
-![web-ss-1.png](s1.png)
-![alt text](s2.png)
+![web-ss-1.png](assets/s1.png)
+![alt text](assets/s2.png)
 
 ---
 
