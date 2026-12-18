@@ -136,7 +136,7 @@ Welcome to this MLOps project, designed to demonstrate a robust pipeline for man
 ---
 
 ## 🛠️ Additional Resources
-- **Crash Course on setup.py and pyproject.toml**: See `crashcourse.txt` for details.
+- **setup.py and pyproject.toml details**: See `setupdetails.txt` for details.
 - **GitHub Secrets**: Manage secrets for secure CI/CD pipelines.
 
 ---
@@ -146,6 +146,12 @@ Welcome to this MLOps project, designed to demonstrate a robust pipeline for man
 1. **Data Ingestion** ➔ **Data Validation** ➔ **Data Transformation**
 2. **Model Training** ➔ **Model Evaluation** ➔ **Model Deployment**
 3. **CI/CD Automation** with GitHub Actions, Docker, AWS EC2, and ECR
+
+---
+
+## Web App Screenshot
+![web-ss-1.png](s1.png)
+![alt text](s2.png)
 
 ---
 
